@@ -21,6 +21,7 @@ NON_STRICT_NODE_TYPE_WEIGHTS: Final[Dict[str, int]] = {
     '__init__': 10,
     '__post_init__': 11,
     '__str__': 12,
+    'magic_method': 12,
 
     'save': 13,
     'delete': 14,
@@ -35,7 +36,6 @@ NON_STRICT_NODE_TYPE_WEIGHTS: Final[Dict[str, int]] = {
     'protected_class_method': 24,
     'private_class_method': 24,
     'method': 26,
-    'magic_method': 27,
     'protected_method': 27,
     'private_method': 27,
 }
@@ -57,6 +57,7 @@ STRICT_NODE_TYPE_WEIGHTS: Final[Dict[str, int]] = {
     '__init__': 10,
     '__post_init__': 11,
     '__str__': 12,
+    'magic_method': 12,
 
     'save': 13,
     'delete': 14,
@@ -72,7 +73,6 @@ STRICT_NODE_TYPE_WEIGHTS: Final[Dict[str, int]] = {
     'private_class_method': 28,
     'method': 29,
     'protected_method': 30,
-    'magic_method': 31,
     'private_method': 32,
 }
 

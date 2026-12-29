@@ -186,10 +186,12 @@ def test_save_delete():
     errors = run_validator_for_test_file(
         'special_method.py',
     )
-    assert len(errors) == 6
+    assert len(errors) == 7
     assert errors[0][2] == 'CCE001 A.foo should be after A.__new__'
     assert errors[1][2] == 'CCE001 B.foo should be after B.__init__'
     assert errors[2][2] == 'CCE001 C.foo should be after C.__post_init__'
     assert errors[3][2] == 'CCE001 D.foo should be after D.__str__'
     assert errors[4][2] == 'CCE001 E.foo should be after E.save'
     assert errors[5][2] == 'CCE001 F.foo should be after F.delete'
+    assert errors[6][2] == 'CCE001 H.foo should be after H.__eq__'
+    assert run_validator_for_test_file('special_method.py', strict_mode=True) == errors
