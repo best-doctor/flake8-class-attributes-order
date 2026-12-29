@@ -45,3 +45,22 @@ class F:
 
     def delete(self):
       pass
+
+
+class G:
+
+    def __iter__(self):
+        pass
+
+    @property
+    def value(self):
+        pass
+
+
+class H:
+
+    def foo(self):
+        pass
+
+    def __eq__(self, other):
+        pass
